@@ -1,7 +1,12 @@
 {
   "playlistId": "PL9sQLK1ZZa9M7lOQB-8w9zii8UOV-ioMz",
-  "updatedAt": "2026-12-09T03:26:47.484Z",
+  "updatedAt": "2026-12-09T20:15:11.649Z",
   "items": [
+    {
+      "videoId": "7folgyjj6cs",
+      "title": "DISTRUGGO LE RANKED DI POKELIKE! | Pokemon Roguelike Pokelike",
+      "published": "2026-12-09T11:00:28+00:00"
+    },
     {
       "videoId": "csmrpslHAaI",
       "title": "LE RANKED SONO INCREDIBILI! | Pokemon Roguelike Pokelike",
@@ -71,11 +76,6 @@
       "videoId": "Rvr1zGchOAg",
       "title": "NUOVO AGGIORNAMENTO ASSURDO! | Pokemon Roguelike Pokesurvivor",
       "published": "2026-10-23T10:00:22+00:00"
-    },
-    {
-      "videoId": "q49nX8EWhRQ",
-      "title": "DISTRUGGIAMO ARCEUS IN COOP! | Pokemon Roguelike Pokesurvivor",
-      "published": "2026-10-20T10:00:17+00:00"
     }
   ]
 }
