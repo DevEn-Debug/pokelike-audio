@@ -1,7 +1,12 @@
 {
   "playlistId": "PL9sQLK1ZZa9M7lOQB-8w9zii8UOV-ioMz",
-  "updatedAt": "2026-12-11T23:01:49.368Z",
+  "updatedAt": "2026-12-12T14:08:17.402Z",
   "items": [
+    {
+      "videoId": "2l0OYJ3c68o",
+      "title": "MODALITA IMPOSSIBILE SU UNIMA! | Pokemon Roguelike Pokelike",
+      "published": "2026-12-12T11:00:34+00:00"
+    },
     {
       "videoId": "7folgyjj6cs",
       "title": "DISTRUGGO LE RANKED DI POKELIKE! | Pokemon Roguelike Pokelike",
@@ -71,11 +76,6 @@
       "videoId": "UwfyzggjPcQ",
       "title": "IL NUMERO 1 IN ITALIA MI COACHA SU POKEMON TFT! | Pokemon Kanto Tactics TFT",
       "published": "2026-10-25T11:00:14+00:00"
-    },
-    {
-      "videoId": "Rvr1zGchOAg",
-      "title": "NUOVO AGGIORNAMENTO ASSURDO! | Pokemon Roguelike Pokesurvivor",
-      "published": "2026-10-23T10:00:22+00:00"
     }
   ]
 }
