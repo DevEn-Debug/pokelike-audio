@@ -1,7 +1,12 @@
 {
   "playlistId": "PL9sQLK1ZZa9M7lOQB-8w9zii8UOV-ioMz",
-  "updatedAt": "2026-12-18T09:16:41.401Z",
+  "updatedAt": "2026-12-18T17:30:25.623Z",
   "items": [
+    {
+      "videoId": "FxEcnd4ESQc",
+      "title": "DISTRUGGO LA TORRE DI ALOLA! | Pokemon Roguelike Pokelike",
+      "published": "2026-12-18T11:00:20+00:00"
+    },
     {
       "videoId": "2l0OYJ3c68o",
       "title": "MODALITA IMPOSSIBILE SU UNIMA! | Pokemon Roguelike Pokelike",
@@ -71,11 +76,6 @@
       "videoId": "-6nRR83p4ho",
       "title": "HO DISTRUTTO LA TORRE DI LAVANDONIA! | Pokemon Roguelike Pokebonk",
       "published": "2026-10-28T11:00:09+00:00"
-    },
-    {
-      "videoId": "UwfyzggjPcQ",
-      "title": "IL NUMERO 1 IN ITALIA MI COACHA SU POKEMON TFT! | Pokemon Kanto Tactics TFT",
-      "published": "2026-10-25T11:00:14+00:00"
     }
   ]
 }
